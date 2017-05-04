@@ -46,11 +46,15 @@ TypeScript hỗ trợ định nghĩa các file chứa thông tin kiểu của c�
 
 > })    
 
-> _export class AppModule { }  
-**Component**
+> _export class AppModule { } 
+  
+**Component** 
+
 * Là thành phần quan trọng nhất của Angular. Có chức năng chính là điều khiển View. 
-* Định nghĩa logic trong component thông qua 1 class, class này sẽ tương tác với view thông qua các thuộc tính của Api và các phương thức.  
-**Template**
+* Định nghĩa logic trong component thông qua 1 class, class này sẽ tương tác với view thông qua các thuộc tính của Api và các phương thức. 
+  
+**Template** 
+
 * Được định nghĩa trong component để định nghĩa View. 
 * Sử dung những nguyên tố cơ bản của HTML như h1 và các Angular's Syntax như {{var}},*ngFor,..
 * Trong template của component này có thể thể hiện component khác dùng tag <selector></selector> nên có thể tạo ra nhiều mối quan hệ kế thừa.
@@ -80,7 +84,7 @@ TypeScript hỗ trợ định nghĩa các file chứa thông tin kiểu của c�
 * Chỉ cho Angular  cách vào 1 lớp.
 * Ví dụ TemplateUrl một trong những config cho @component có tác dụng dẫn liên kết dến template. Template,Component,MetaData cùng mô tả ra 1 view. 
 
-***DataBinding** 
+**DataBinding** 
 * Binding dạng truyền biến. 
 
 `<li>{{hero.name}}</li> `
